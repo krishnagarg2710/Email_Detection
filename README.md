@@ -37,3 +37,5 @@ pip install -r requirements.txt
 Run application:
 
 streamlit run app.py
+
+url:- https://email-spam-detection-06cj.onrender.com
